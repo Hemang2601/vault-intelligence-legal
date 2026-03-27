@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vault Intelligence | Legal Protocol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #090A0E;
+            --card-bg: #14151B;
+            --accent-green: #00E676;
+            --text-main: #D1D3D9;
+            --text-dim: #8A8D9F;
+            --white: #FFFFFF;
+        }
+
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg-color); 
+            color: var(--text-main); 
+            line-height: 1.8; 
+            padding: 40px 20px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container { 
+            max-width: 850px; 
+            width: 100%;
+            background: var(--card-bg); 
+            padding: 50px; 
+            border-radius: 24px; 
+            border: 1px solid rgba(255, 255, 255, 0.08); 
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Subtle glow in the corner */
+        .container::before {
+            content: "";
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(0, 230, 118, 0.05) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        h1 { 
+            color: var(--accent-green); 
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+            font-size: 32px; 
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--accent-green);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+            display: block;
+        }
+
+        h2 { 
+            color: var(--white); 
+            margin-top: 45px; 
+            font-size: 20px; 
+            font-weight: 600;
+            border-left: 3px solid var(--accent-green);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .highlight { 
+            color: var(--accent-green); 
+            font-weight: 600; 
+        }
+
+        ul { 
+            padding-left: 5px; 
+            list-style: none;
+        }
+
+        li { 
+            margin-bottom: 15px; 
+            padding-left: 25px;
+            position: relative;
+        }
+
+        li::before {
+            content: "▹";
+            position: absolute;
+            left: 0;
+            color: var(--accent-green);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--white);
+        }
+
+        .footer { 
+            text-align: center; 
+            margin-top: 60px; 
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-size: 11px; 
+            color: var(--text-dim); 
+            letter-spacing: 2px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 30px 20px; border-radius: 0; }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Legal & Privacy Protocol</h1>
+        <span class="subtitle">System Build V1.0 | Stable Release</span>
+
+        <p><strong>Vault Intelligence</strong> is engineered as a high-security, private analytical utility. By using this application, you acknowledge that your data remains your own, governed by the following protocols.</p>
+
+        <h2>1. Privacy Commitment</h2>
+        <p>We believe that financial data is highly sensitive. Therefore, Vault Intelligence operates as a <span class="highlight">100% Offline Utility</span>.</p>
+        <ul>
+            <li><strong>Local Processing:</strong> Every calculation, SIP projection, and loan model is computed strictly on your device's local hardware.</li>
+            <li><strong>Zero Cloud Connectivity:</strong> The application does not contain code to transmit data to external servers or cloud databases.</li>
+            <li><strong>Absolute Privacy:</strong> We do not collect, harvest, or sell personal identifiers, financial figures, or usage patterns.</li>
+            <li><strong>No Tracking:</strong> There are zero third-party analytics or advertising trackers embedded in the core system.</li>
+        </ul>
+
+        <h2>2. Terms of Use</h2>
+        <p>Your use of the tools provided within the Vault is subject to the following terms:</p>
+        <ul>
+            <li><strong>Educational Projections:</strong> Financial outputs are generated using standard mathematical formulas. These are estimates for educational purposes and do not constitute certified financial advice.</li>
+            <li><strong>User Responsibility:</strong> The developers are not liable for financial decisions made based on the app's outputs. Always consult with a professional advisor for real-world investments.</li>
+            <li><strong>Arcade Zone:</strong> All entertainment modules are designed for offline recreational use only.</li>
+            <li><strong>Data Integrity:</strong> Since no data is backed up to a server, clearing the app's local storage will permanently remove any saved preferences.</li>
+        </ul>
+
+        <div class="footer">
+            ENGINEERED WITH INTEGRITY IN RAJKOT, GUJARAT, INDIA
+        </div>
+    </div>
+</body>
+</html>
